@@ -1,0 +1,17 @@
+package model;
+
+public class CartItem {
+    private String idCustomer;
+    private String idProduct;
+    private int count;
+
+    public CartItem(String idCustomer, String idProduct, int count) {
+        this.idCustomer = idCustomer;
+        this.idProduct = idProduct;
+        this.count = count;
+    }
+
+    public void editCount(int count) {
+        this.count = count;
+    }
+}
